@@ -1,2 +1,0 @@
-# DiplomadoBusinesssAnalyticsArchitecture
-CODESPACE TESTING
